@@ -1,0 +1,172 @@
+{
+  "core": {
+    "start": {
+      "welcome": "👋 Assalomu alaykum, {name}!\n\n🎮 Men Telegram o'yin boti - Mafiya, Durak va Kozel o'yinlarini guruhlarda o'ynashingiz mumkin!\n\n✨ Xususiyatlar:\n• Guruhda Mafiya o'yini\n• Moderatsiya va spam himoyasi\n• VIP obuna va tanga iqtisodiyoti\n• 3 til: O'zbek/Rus/Ingliz\n\n⚡️ Boshlash uchun meni guruhingizga qo'shing va /games buyrug'ini yuboring!"
+    },
+    "lang": {
+      "choose": "🌐 Tilni tanlang:",
+      "set_ok": "✅ Til {lang} ga o'rnatildi"
+    },
+    "error": {
+      "generic": "❌ Xatolik yuz berdi. Keyinroq qayta urinib ko'ring.",
+      "no_permission": "🚫 Sizda bu amalni bajarish uchun ruxsat yo'q",
+      "dm_required": "📱 Iltimos, avval botni shaxsiy xabarlarda ishga tushiring: /start",
+      "outdated_button": "⚠️ Bu tugma eskirgan. Yangi buyruqni yuboring.",
+      "rate_limited": "⏳ Juda ko'p so'rovlar. Iltimos, {seconds} soniya kuting."
+    }
+  },
+  "access": {
+    "gate": {
+      "join_channel": "📢 Botdan foydalanish uchun kanalimizga a'zo bo'ling:\n{channel}"
+    },
+    "vip": {
+      "info": "👑 VIP Obuna\n\n🎁 Imtiyozlar:\n• Shaxsiy o'yin yaratish\n• Tezkor matchmaking\n• VIP belgisi profilida\n• O'yinlar orasida reklama yo'q\n• Kunlik tangalar 2x\n• VIP rollarga kirish (Manyak va boshqalar)\n\n💰 Narx: {price} so'm/oy",
+      "buy": "💳 VIP sotib olish:",
+      "active_until": "✅ VIP obunangiz {date} gacha faol"
+    },
+    "coin": {
+      "balance": "💰 Sizning balansingiz: {amount} tanga"
+    },
+    "store": {
+      "title": "🛒 Do'kon\n\nTangalarni sarflang yoki VIP sotib oling:"
+    },
+    "payment": {
+      "pending": "⏳ To'lov kutilmoqda...",
+      "success": "✅ To'lov muvaffaqiyatli! Rahmat!",
+      "failed": "❌ To'lov amalga oshmadi. Qaytadan urinib ko'ring."
+    }
+  },
+  "patrol": {
+    "enabled": "✅ Patrol tizimi yoqildi",
+    "disabled": "❌ Patrol tizimi o'chirildi",
+    "warn": {
+      "issued": "⚠️ Ogohlantirish {count}/3\nSabab: {reason}"
+    },
+    "mute": {
+      "applied": "🔇 Foydalanuvchi {duration} ga ovozsiz qilindi"
+    },
+    "ban": {
+      "applied": "🚫 Foydalanuvchi bloklandi"
+    },
+    "captcha": {
+      "prompt": "🤖 Iltimos, siz robot emasligingizni tasdiqlang:\nQuyidagi tugmani {seconds} soniya ichida bosing.",
+      "passed": "✅ Tasdiqlandi! Xush kelibsiz!",
+      "failed": "❌ Vaqt tugadi. Siz cheklangansiz."
+    },
+    "settings": {
+      "title": "⚙️ Patrol Sozlamalari"
+    }
+  },
+  "games": {
+    "menu": {
+      "title": "🎮 O'yinni tanlang:"
+    },
+    "lobby": {
+      "created": "🎯 O'yin lobbi yaratildi! Qo'shiling!",
+      "joined": "{user} qo'shildi ({count}/{max})",
+      "left": "{user} chiqib ketdi",
+      "starting": "⏳ O'yin {seconds} soniyada boshlanadi...",
+      "cancelled": "❌ O'yin bekor qilindi - yetarli o'yinchilar yo'q"
+    }
+  },
+  "mafia": {
+    "lobby": {
+      "title": "🎭 Mafiya O'yini\n\nO'yinchilar: {count}/{max}\nQo'shilish uchun tugmani bosing!",
+      "need_players": "Boshlash uchun kamida {min} ta o'yinchi kerak"
+    },
+    "starting": "🎬 O'yin boshlanmoqda! Rollar shaxsiy xabarlarda yuborildi...",
+    "role": {
+      "sent_dm": "🎭 Sizning rolingiz: {role}\n\n{description}",
+      "citizen": "👤 Fuqaro\n\nSiz oddiy fuqarosiz. Mafiyani topish va ovoz berish orqali ularni yo'q qilish - sizning vazifangiz!",
+      "mafia": "🔪 Mafiya\n\nSiz mafiya a'zosisiz! Kechasi jamoangiz bilan birga qurbonni tanlang.",
+      "don": "👑 Don\n\nSiz mafiya rahbarisiz! Kechasi jamoangiz bilan qurbonni tanlang va Sherifni tekshirishingiz mumkin.",
+      "doctor": "💉 Shifokor\n\nKechasi bir o'yinchini davolashingiz va uni o'limdan saqlab qolishingiz mumkin.",
+      "sheriff": "🔫 Sherif\n\nKechasi bir o'yinchini tekshirib, u Mafiyami yoki yo'qligini bilishingiz mumkin.",
+      "maniac": "🔪 Manyak\n\nSiz mustaqil qotilsiz! Kechasi har qanday o'yinchini o'ldirishingiz mumkin (VIP rol)."
+    },
+    "night": {
+      "start": "🌙 Kecha tushdi... Hammalar uxlaydi.\n\n{role_actions}",
+      "mafia_choose": "🔪 Mafiya, qurbonni tanlang:",
+      "doctor_choose": "💉 Shifokor, kimni davolaysiz?",
+      "sheriff_choose": "🔫 Sherif, kimni tekshirasiz?",
+      "maniac_choose": "🔪 Manyak, qurbonni tanlang:",
+      "action_recorded": "✅ Harakatingiz qayd etildi",
+      "waiting": "⏳ Boshqa rollarni kutmoqda..."
+    },
+    "day": {
+      "start": "☀️ Tong otdi!\n\n{events}\n\nMuhokama vaqti! Kim shubhali?",
+      "killed": "💀 {user} kechasi o'ldirildi. Ular {role} edi.",
+      "saved": "💚 Shifokor birovni saqlab qoldi!",
+      "no_deaths": "✨ Kecha tinch o'tdi - hech kim o'lmadi."
+    },
+    "vote": {
+      "start": "🗳 Ovoz berish vaqti!\n\nKimni yo'q qilmoqchisiz?",
+      "recorded": "✅ Ovozingiz qayd etildi: {target}",
+      "result": "📊 Ovoz berish natijalari:\n{results}\n\n🎯 {eliminated} yo'q qilindi. Ular {role} edi.",
+      "tie": "🤝 Ovozlar teng - hech kim yo'q qilinmadi.",
+      "no_votes": "⚠️ Hech kim ovoz bermadi."
+    },
+    "last_words": {
+      "prompt": "💬 {user}, oxirgi so'zlaringiz? ({seconds} soniya)"
+    },
+    "game": {
+      "end": {
+        "mafia_win": "🔴 Mafiya g'alaba qozondi!\n\n🎭 Rollar:\n{roles}\n\n💰 Mukofotlar berildi!",
+        "citizens_win": "🟢 Fuqarolar g'alaba qozondi!\n\n🎭 Rollar:\n{roles}\n\n💰 Mukofotlar berildi!"
+      }
+    },
+    "admin": {
+      "force_end": "⚠️ O'yin admin tomonidan to'xtatildi"
+    },
+    "error": {
+      "already_voted": "❌ Siz allaqachon ovoz berdingiz",
+      "not_alive": "💀 Siz o'yindan chiqdingiz",
+      "not_your_turn": "⏳ Sizning navbatingiz emas",
+      "invalid_target": "❌ Noto'g'ri nishon",
+      "game_not_found": "❌ O'yin topilmadi",
+      "already_in_game": "❌ Siz allaqachon o'yinda",
+      "lobby_full": "❌ Lobbi to'la",
+      "dm_required": "📱 Rol ma'lumotini olish uchun botni shaxsiy xabarlarda ishga tushiring!"
+    }
+  },
+  "economy": {
+    "daily": {
+      "claimed": "🎁 Kunlik bonus olingan: +{amount} tanga!",
+      "already_claimed": "⏰ Kunlik bonus allaqachon olingan. Keyingi: {time}"
+    },
+    "reward": {
+      "win": "🏆 G'alaba mukofoti: +{amount} tanga!",
+      "loss": "🎮 O'yin mukofoti: +{amount} tanga"
+    },
+    "insufficient": "❌ Yetarli tangalar yo'q. Kerak: {required}, Mavjud: {balance}"
+  },
+  "admin": {
+    "panel": {
+      "title": "👑 Admin Panel",
+      "stats": "📊 Statistika:\n\n👥 Jami foydalanuvchilar: {users}\n🎮 Bugun o'yinlar: {games}\n💰 VIP obunachilar: {vip}\n💵 Bugun daromad: {revenue}"
+    },
+    "broadcast": {
+      "prompt": "📢 Barcha foydalanuvchilarga xabar yuboring:",
+      "sent": "✅ Xabar {count} ta foydalanuvchiga yuborildi",
+      "failed": "❌ Xabar yuborishda xatolik"
+    },
+    "give": {
+      "vip_success": "✅ {user} ga {days} kun VIP berildi",
+      "coins_success": "✅ {user} ga {amount} tanga berildi"
+    }
+  },
+  "common": {
+    "buttons": {
+      "join": "🎮 Qo'shilish",
+      "leave": "🚪 Chiqish",
+      "start": "▶️ Boshlash",
+      "cancel": "❌ Bekor qilish",
+      "back": "◀️ Orqaga",
+      "close": "✖️ Yopish",
+      "yes": "✅ Ha",
+      "no": "❌ Yo'q",
+      "next": "➡️ Keyingi",
+      "buy": "💳 Sotib olish"
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "core": {
+    "start": {
+      "welcome": "👋 Hello, {name}!\n\n🎮 I'm a Telegram game bot - play Mafia, Durak and Kozel games in groups!\n\n✨ Features:\n• Group Mafia game\n• Moderation and spam protection\n• VIP subscription and coin economy\n• 3 languages: Uzbek/Russian/English\n\n⚡️ Add me to your group and send /games to start!"
+    },
+    "lang": {
+      "choose": "🌐 Choose your language:",
+      "set_ok": "✅ Language set to {lang}"
+    },
+    "error": {
+      "generic": "❌ An error occurred. Please try again later.",
+      "no_permission": "🚫 You don't have permission for this action",
+      "dm_required": "📱 Please start the bot in private messages first: /start",
+      "outdated_button": "⚠️ This button is outdated. Send a new command.",
+      "rate_limited": "⏳ Too many requests. Please wait {seconds} seconds."
+    }
+  },
+  "access": {
+    "gate": {
+      "join_channel": "📢 To use the bot, join our channel:\n{channel}"
+    },
+    "vip": {
+      "info": "👑 VIP Subscription\n\n🎁 Benefits:\n• Create private games\n• Fast matchmaking\n• VIP badge in profile\n• No ads between games\n• Daily coins x2\n• Access to VIP roles (Maniac, etc.)\n\n💰 Price: {price} sum/month",
+      "buy": "💳 Buy VIP:",
+      "active_until": "✅ Your VIP is active until {date}"
+    },
+    "coin": {
+      "balance": "💰 Your balance: {amount} coins"
+    },
+    "store": {
+      "title": "🛒 Store\n\nSpend coins or buy VIP:"
+    },
+    "payment": {
+      "pending": "⏳ Payment pending...",
+      "success": "✅ Payment successful! Thank you!",
+      "failed": "❌ Payment failed. Please try again."
+    }
+  },
+  "patrol": {
+    "enabled": "✅ Patrol system enabled",
+    "disabled": "❌ Patrol system disabled",
+    "warn": {
+      "issued": "⚠️ Warning {count}/3\nReason: {reason}"
+    },
+    "mute": {
+      "applied": "🔇 User muted for {duration}"
+    },
+    "ban": {
+      "applied": "🚫 User banned"
+    },
+    "captcha": {
+      "prompt": "🤖 Please verify you're not a robot:\nPress the button below within {seconds} seconds.",
+      "passed": "✅ Verified! Welcome!",
+      "failed": "❌ Time's up. You've been restricted."
+    },
+    "settings": {
+      "title": "⚙️ Patrol Settings"
+    }
+  },
+  "games": {
+    "menu": {
+      "title": "🎮 Choose a game:"
+    },
+    "lobby": {
+      "created": "🎯 Game lobby created! Join now!",
+      "joined": "{user} joined ({count}/{max})",
+      "left": "{user} left",
+      "starting": "⏳ Game starting in {seconds} seconds...",
+      "cancelled": "❌ Game cancelled - not enough players"
+    }
+  },
+  "mafia": {
+    "lobby": {
+      "title": "🎭 Mafia Game\n\nPlayers: {count}/{max}\nPress button to join!",
+      "need_players": "Need at least {min} players to start"
+    },
+    "starting": "🎬 Game starting! Roles sent via DM...",
+    "role": {
+      "sent_dm": "🎭 Your role: {role}\n\n{description}",
+      "citizen": "👤 Citizen\n\nYou're an ordinary citizen. Your task is to find the mafia and eliminate them by voting!",
+      "mafia": "🔪 Mafia\n\nYou're a mafia member! At night, choose a victim with your team.",
+      "don": "👑 Don\n\nYou're the mafia boss! At night, choose a victim with your team and you can check the sheriff.",
+      "doctor": "💉 Doctor\n\nAt night you can heal one player and save them from death.",
+      "sheriff": "🔫 Sheriff\n\nAt night you can check one player to see if they're mafia or not.",
+      "maniac": "🔪 Maniac\n\nYou're an independent killer! At night you can kill any player (VIP role)."
+    },
+    "night": {
+      "start": "🌙 Night has fallen... Everyone is asleep.\n\n{role_actions}",
+      "mafia_choose": "🔪 Mafia, choose your target:",
+      "doctor_choose": "💉 Doctor, who will you heal?",
+      "sheriff_choose": "🔫 Sheriff, who will you check?",
+      "maniac_choose": "🔪 Maniac, choose your target:",
+      "action_recorded": "✅ Your action has been recorded",
+      "waiting": "⏳ Waiting for other roles..."
+    },
+    "day": {
+      "start": "☀️ Morning has come!\n\n{events}\n\nDiscussion time! Who's suspicious?",
+      "killed": "💀 {user} was killed at night. They were {role}.",
+      "saved": "💚 The Doctor saved someone!",
+      "no_deaths": "✨ The night was peaceful - no one died."
+    },
+    "vote": {
+      "start": "🗳 Voting time!\n\nWho do you want to eliminate?",
+      "recorded": "✅ Your vote has been recorded: {target}",
+      "result": "📊 Voting results:\n{results}\n\n🎯 {eliminated} was eliminated. They were {role}.",
+      "tie": "🤝 Votes are tied - no one eliminated.",
+      "no_votes": "⚠️ No one voted."
+    },
+    "last_words": {
+      "prompt": "💬 {user}, any last words? ({seconds} seconds)"
+    },
+    "game": {
+      "end": {
+        "mafia_win": "🔴 Mafia wins!\n\n🎭 Roles:\n{roles}\n\n💰 Rewards distributed!",
+        "citizens_win": "🟢 Citizens win!\n\n🎭 Roles:\n{roles}\n\n💰 Rewards distributed!"
+      }
+    },
+    "admin": {
+      "force_end": "⚠️ Game stopped by admin"
+    },
+    "error": {
+      "already_voted": "❌ You've already voted",
+      "not_alive": "💀 You've been eliminated",
+      "not_your_turn": "⏳ Not your turn",
+      "invalid_target": "❌ Invalid target",
+      "game_not_found": "❌ Game not found",
+      "already_in_game": "❌ You're already in a game",
+      "lobby_full": "❌ Lobby is full",
+      "dm_required": "📱 Start the bot in private messages to receive role information!"
+    }
+  },
+  "economy": {
+    "daily": {
+      "claimed": "🎁 Daily bonus claimed: +{amount} coins!",
+      "already_claimed": "⏰ Daily bonus already claimed. Next: {time}"
+    },
+    "reward": {
+      "win": "🏆 Victory reward: +{amount} coins!",
+      "loss": "🎮 Game reward: +{amount} coins"
+    },
+    "insufficient": "❌ Insufficient coins. Need: {required}, Have: {balance}"
+  },
+  "admin": {
+    "panel": {
+      "title": "👑 Admin Panel",
+      "stats": "📊 Statistics:\n\n👥 Total users: {users}\n🎮 Games today: {games}\n💰 VIP subscribers: {vip}\n💵 Revenue today: {revenue}"
+    },
+    "broadcast": {
+      "prompt": "📢 Send message to all users:",
+      "sent": "✅ Message sent to {count} users",
+      "failed": "❌ Error sending message"
+    },
+    "give": {
+      "vip_success": "✅ {user} received VIP for {days} days",
+      "coins_success": "✅ {user} received {amount} coins"
+    }
+  },
+  "common": {
+    "buttons": {
+      "join": "🎮 Join",
+      "leave": "🚪 Leave",
+      "start": "▶️ Start",
+      "cancel": "❌ Cancel",
+      "back": "◀️ Back",
+      "close": "✖️ Close",
+      "yes": "✅ Yes",
+      "no": "❌ No",
+      "next": "➡️ Next",
+      "buy": "💳 Buy"
+    }
+  }
+}

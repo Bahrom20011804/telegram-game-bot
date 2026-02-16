@@ -203,16 +203,16 @@ async def handle_mafia_start(callback: CallbackQuery, i18n: callable, **kwargs):
     await callback.message.edit_text(i18n("mafia.starting"))
     
     # Send roles via DM
-    for user_id, player in engine.players.items():
+    for player_id, player in engine.players.items():
         role = player["role"]
         role_key = f"mafia.role.{role.value}"
         try:
             await callback.bot.send_message(
-                user_id,
+                player_id,
                 i18n("mafia.role.sent_dm", role=i18n(f"mafia.role.{role.value}"), description=i18n(role_key))
             )
         except Exception as e:
-            logger.warning(f"Failed to send role DM to {user_id}: {e}")
+            logger.warning(f"Failed to send role DM to {player_id}: {e}")
             # Notify in group that user needs to start bot
             await callback.message.answer(
                 f"⚠️ {player['first_name']}: {i18n('mafia.error.dm_required')}"

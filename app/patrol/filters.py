@@ -25,7 +25,7 @@ class PatrolFilters:
         Returns True if flooding detected.
         """
         now = time.time()
-        key = f"{chat_id}:{user_id}"
+        key = f"user:{user_id}:chat:{chat_id}"
         
         # Get user's message times
         if key not in self.flood_tracker:

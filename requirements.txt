@@ -1,6 +1,6 @@
 # Core Bot Framework
 aiogram==3.13.1
-aiohttp==3.10.10
+aiohttp==3.13.3
 
 # Database
 asyncpg==0.29.0

@@ -1,7 +1,7 @@
 """Mafia game roles."""
 
 from enum import Enum
-from typing import Dict
+from typing import Dict, List
 
 
 class RoleType(str, Enum):
@@ -28,7 +28,7 @@ class Role:
         return f"mafia.role.{self.role_type.value}"
 
 
-def distribute_roles(player_count: int, has_vip: bool = False) -> list[RoleType]:
+def distribute_roles(player_count: int, has_vip: bool = False) -> List[RoleType]:
     """
     Distribute roles based on player count.
     

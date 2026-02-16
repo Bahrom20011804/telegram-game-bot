@@ -42,7 +42,7 @@ class VIPSystem:
             return expiry
     
     @staticmethod
-    async def grant_vip(user_id: int, days: int = 30) -> bool:
+    async def grant_vip(user_id: int, days: int = 30, tariff_id: int = 1) -> bool:
         """Grant VIP subscription to user."""
         async with async_session_maker() as session:
             # Check existing subscription
@@ -61,6 +61,7 @@ class VIPSystem:
                 # Create new subscription
                 subscription = Subscription(
                     user_id=user_id,
+                    tariff_id=tariff_id,
                     status="active",
                     expires_at=datetime.utcnow() + timedelta(days=days)
                 )

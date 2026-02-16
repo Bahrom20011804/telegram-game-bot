@@ -17,6 +17,7 @@ from app.db.database import init_db, close_db, async_session_maker
 from app.db.redis import redis_manager
 from app.db.repositories.user_repo import UserRepository
 from app.common.keyboards import create_language_keyboard, create_game_menu_keyboard
+from app.games.mafia import handlers as mafia_handlers
 
 # Configure logging
 logging.basicConfig(
@@ -180,6 +181,7 @@ async def main():
     
     # Register routers
     dp.include_router(router)
+    dp.include_router(mafia_handlers.router)
     
     # Register startup/shutdown handlers
     dp.startup.register(on_startup)

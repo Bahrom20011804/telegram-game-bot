@@ -1,0 +1,20 @@
+# Core Bot Framework
+aiogram==3.13.1
+aiohttp==3.13.3
+
+# Database
+asyncpg==0.29.0
+sqlalchemy[asyncio]==2.0.35
+alembic==1.13.3
+
+# Redis
+redis[hiredis]==5.1.1
+
+# Configuration & Environment
+pydantic==2.9.2
+pydantic-settings==2.6.0
+python-dotenv==1.0.1
+
+# Utilities
+python-dateutil==2.9.0.post0
+pytz==2024.2
